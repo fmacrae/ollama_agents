@@ -4,4 +4,12 @@ I was reading a book about AGI [Considerations](https://www.routledge.com/Consid
 
 I let the experiment run for several days with my 3060 12Gb card whirring away.  As I had the ability to interject into their conversations I tested temporal awareness and interestingly for most of the models without the context of the sqllite database storing long term memory they claimed they did not, but with a day or so of interactions they changed their minds.  
 
+You'll need to install ollama https://ollama.com/download and download some local or use cloud models.  I'd use local only for this.
+
+
+pip install ollama
+pip install chromadb
+
+
+
 <img width="1305" height="896" alt="Agents Chatting" src="https://github.com/user-attachments/assets/af0a4c02-522c-466c-89d0-3591f75cb80e" />
