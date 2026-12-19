@@ -18,6 +18,6 @@ pip uninstall -y tokenizers
 pip install --no-cache-dir "tokenizers>=0.19.0,<0.22.0"
 
 ```
-
+If running on a laptop maybe go for something like llama3.1:8b if running on a laptop.
 
 <img width="1305" height="896" alt="Agents Chatting" src="https://github.com/user-attachments/assets/af0a4c02-522c-466c-89d0-3591f75cb80e" />
