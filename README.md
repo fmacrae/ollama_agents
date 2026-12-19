@@ -11,6 +11,8 @@ pip install ollama
 pip install chromadb
 pip install tokenization
 pip install tokenizer
+pip install --upgrade nltk
+python -m nltk.downloader popular
 ```
 
 
