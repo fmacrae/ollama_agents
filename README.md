@@ -13,6 +13,10 @@ pip install tokenization
 pip install tokenizer
 pip install --upgrade nltk
 python -m nltk.downloader popular
+pip install keras
+pip uninstall -y tokenizers
+pip install --no-cache-dir "tokenizers>=0.19.0,<0.22.0"
+
 ```
 
 
