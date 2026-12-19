@@ -9,6 +9,8 @@ You'll need to install ollama https://ollama.com/download and download some loca
 ```
 pip install ollama
 pip install chromadb
+pip install tokenization
+pip install tokenizer
 ```
 
 
