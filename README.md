@@ -12,20 +12,7 @@ two ChatAgents, ChromaDB-backed persistent memory with timestamps (memory.py), S
 
 ## Dependencies:
 ```
-pip install ollama
-pip install chromadb
-pip install tokenization
-pip install tokenizer
-pip install --upgrade nltk
-python -m nltk.downloader popular
-pip install keras
-
-# optional fix if you get AttributeError: 'tokenizers.Tokenizer' object has no attribute 'enable_truncation' in
-# query. error when running the code.
-
-pip uninstall -y tokenizers
-pip install --no-cache-dir "tokenizers>=0.19.0,<0.22.0"
-
+pip install --upgrade -r requirements.txt && python -m nltk.downloader popular
 ```
 On Windows I had to restrict the version of tokenizers due to a known conflict.  Didn't get that on ubuntu though so might have just been my laptop setup.
 
