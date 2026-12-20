@@ -4,7 +4,7 @@ I was reading a book about AGI [Considerations on the AI Endgame](https://www.ro
 
 I let the experiment run for several days with my 3060 12Gb card whirring away.  As I had the ability to interject into their conversations I tested temporal awareness and interestingly for most of the models without the context of the SQLite database storing long term memory they claimed they did not, but with a day or so of interactions they changed their minds.  
 
-You'll need to install ollama https://ollama.com/download and download some local or use cloud models.  I'd used local models only for this.
+You'll need to install ollama https://ollama.com/download and download some local or use cloud models.  I'd used local models only for this.  If running on a laptop maybe go for something like llama3.1:8b.
 
 ## How it works
 two ChatAgents, ChromaDB-backed persistent memory with timestamps (memory.py), SQLite long-term store, interject via the UI. That's where the temporal-awareness actually lives (memory timestamping is probably how the experiment works).
@@ -16,7 +16,7 @@ pip install --upgrade -r requirements.txt && python -m nltk.downloader popular
 ```
 On Windows I had to restrict the version of tokenizers due to a known conflict.  Didn't get that on ubuntu though so might have just been my laptop setup.
 
-## Architechture and workflow:
+## Architecture and workflow:
 
 <img width="3152" height="4688" alt="fmacrae-ollama_agents-diagram" src="https://github.com/user-attachments/assets/6d90d761-37fd-4718-beed-1a4754d8d555" />
 Check out https://gitdiagram.com/ to make diagrams like this direct from your repo!
@@ -24,7 +24,7 @@ Check out https://gitdiagram.com/ to make diagrams like this direct from your re
 
 
 
-If running on a laptop maybe go for something like llama3.1:8b.
+
 
 ## Run command:
 ```
