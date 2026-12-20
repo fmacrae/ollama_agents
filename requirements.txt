@@ -1,3 +1,9 @@
 streamlit
 ollama
 chromadb
+tokenization
+tokenizer
+nltk
+keras
+# Pinned to prevent AttributeError: 'tokenizers.Tokenizer' object has no attribute 'enable_truncation'
+tokenizers>=0.19.0,<0.22.0
