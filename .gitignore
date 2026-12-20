@@ -1,0 +1,29 @@
+# ChromaDB / persistent agent memory directories
+saved_memories/
+test_memory*/
+
+# SQLite databases and lock/journal files
+*.sqlite
+*.sqlite3
+*.sqlite3-journal
+*.sqlite3-wal
+*.sqlite3-shm
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local environment & OS files
+.env
+.DS_Store
