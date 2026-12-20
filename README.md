@@ -1,10 +1,10 @@
 # Agentic persistent Memory and the impact on temporal awareness.
 
-I was reading a book about AGI [Considerations](https://www.routledge.com/Considerations-on-the-AI-Endgame-Ethics-Risks-and-Computational-Frameworks/Ziesche-Yampolskiy/p/book/9781032933832) and the concept of qualia. I thought it might be interesting to give persistent memory to agents and let them discuss.  Interestingly this is now commonplace in most of the agents we use nowadays.  
+I was reading a book about AGI [Considerations on the AI Endgame](https://www.routledge.com/Considerations-on-the-AI-Endgame-Ethics-Risks-and-Computational-Frameworks/Ziesche-Yampolskiy/p/book/9781032933832) and the concept of qualia. I thought it might be interesting to give persistent memory to agents and let them discuss.  Interestingly this is now commonplace in most of the agents we use nowadays.  
 
 I let the experiment run for several days with my 3060 12Gb card whirring away.  As I had the ability to interject into their conversations I tested temporal awareness and interestingly for most of the models without the context of the sqllite database storing long term memory they claimed they did not, but with a day or so of interactions they changed their minds.  
 
-You'll need to install ollama https://ollama.com/download and download some local or use cloud models.  I'd use local only for this.
+You'll need to install ollama https://ollama.com/download and download some local or use cloud models.  I'd used local models only for this.
 
 ```
 pip install ollama
