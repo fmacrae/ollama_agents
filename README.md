@@ -7,7 +7,7 @@ I let the experiment run for several days with my 3060 12Gb card whirring away. 
 You'll need to install ollama https://ollama.com/download and download some local or use cloud models.  I'd used local models only for this.
 
 ## How it works
-two ChatAgents, ChromaDB-backed persistent memory with timestamps (memory.py), SQLite long-term store, interject via the UI. That's where the temporal-awareness claim actually lives (memory timestamping is how the experiment works).
+two ChatAgents, ChromaDB-backed persistent memory with timestamps (memory.py), SQLite long-term store, interject via the UI. That's where the temporal-awareness actually lives (memory timestamping is probably how the experiment works).
 
 
 ## Dependencies:
@@ -45,3 +45,12 @@ streamlit run app.py
 ```
 
 <img width="1305" height="896" alt="Agents Chatting" src="https://github.com/user-attachments/assets/af0a4c02-522c-466c-89d0-3591f75cb80e" />
+
+## Known Errors
+
+Error: ResponseError: llama-server process has terminated: exit status 0xc0000409: The system
+detected an overrun of a stack-based buffer in this application. This overrun could
+potentially allow a malicious user to gain control of this application.: CUDA error:
+shared object initialization failed (status code: 500)
+
+Solution:  Try using smaller LLMs.
